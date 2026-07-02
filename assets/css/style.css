@@ -1,0 +1,288 @@
+/* ===========================================================
+   RESET
+   =========================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    color: #222;
+    line-height: 1.7;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===========================================================
+   NAVBAR
+   =========================================================== */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-size: 18px;
+    font-weight: 700;
+    color: #16213e;
+}
+
+.navbar .nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar .nav-links a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease-in-out;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+    color: #0d6efd;
+}
+
+.navbar .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px 12px;
+}
+
+.navbar .hamburger span {
+    width: 24px;
+    height: 3px;
+    background: #16213e;
+    border-radius: 2px;
+}
+
+/* ===========================================================
+   HERO SECTION
+   =========================================================== */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("https://images.unsplash.com/photo-1522252234503-e356532cafd5?q=80&w=2070&auto=format&fit=crop");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: #e5e7eb;
+    margin-bottom: 30px;
+}
+
+.hero .btn-primary {
+    display: inline-block;
+    padding: 14px 32px;
+    background: #0d6efd;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background 0.2s ease-in-out;
+}
+
+.hero .btn-primary:hover {
+    background: #0b5ed7;
+}
+
+/* ===========================================================
+   SECTION TITLE
+   =========================================================== */
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: 600;
+    font-size: 1.8rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #0d6efd;
+    position: relative;
+    margin: 14px auto 0;
+    border-radius: 2px;
+}
+
+.section-title.left {
+    text-align: left;
+}
+
+.section-title.left::after {
+    margin: 14px 0 0;
+}
+
+/* ===========================================================
+   ABOUT / CONTENT SECTION
+   =========================================================== */
+.content-section {
+    padding: 70px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.content-section p {
+    font-size: 15px;
+    color: #4b5563;
+}
+
+.about-section {
+    background: #f5f6fa;
+    padding: 60px 20px;
+}
+
+.about-wrapper {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.about-wrapper .section-title {
+    margin-bottom: 0;
+}
+
+.about-photo {
+    width: 130px;
+    height: 130px;
+    min-width: 130px;
+    border-radius: 50%;
+    background: #e4e6ec;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9aa0ac;
+    font-size: 13px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-text p {
+    font-size: 14.5px;
+    color: #4b5563;
+    margin-bottom: 14px;
+}
+
+@media screen and (max-width: 600px) {
+    .about-wrapper { flex-direction: column; text-align: center; }
+}
+
+/* ===========================================================
+   EXPERIENCE CARDS
+   =========================================================== */
+.experience-section {
+    background: #f8f9fa;
+    padding: 70px 20px;
+}
+
+.experience-list {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.experience-list li {
+    list-style: none;
+    background: #fff;
+    border-left: 4px solid #0d6efd;
+    padding: 16px 20px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    font-size: 14.5px;
+    color: #333;
+}
+
+.experience-list li strong {
+    color: #16213e;
+}
+
+/* ===========================================================
+   FOOTER
+   =========================================================== */
+footer {
+    background: #16213e;
+    color: #c7c9d1;
+    text-align: center;
+    padding: 20px;
+    font-size: 12.5px;
+}
+
+/* ===========================================================
+   RESPONSIVE
+   =========================================================== */
+@media screen and (max-width: 768px) {
+    .navbar { padding: 12px 20px; }
+    .navbar .nav-links {
+        display: none;
+        flex-direction: column;
+        gap: 14px;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.98);
+        padding: 16px 20px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+    }
+    .navbar .nav-links.open { display: flex; }
+    .navbar .hamburger { display: flex; }
+    .hero { padding: 90px 15px; }
+    .hero h1 { font-size: 2.5rem; }
+    .hero p { font-size: 1rem; }
+    .section-title { font-size: 1.5rem; }
+}
+
+@media screen and (max-width: 480px) {
+    .hero { padding: 60px 15px; }
+    .hero h1 { font-size: 2rem; }
+    .hero p { font-size: 0.9rem; }
+    .content-section, .experience-section { padding: 45px 15px; }
+}
